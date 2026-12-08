@@ -83,3 +83,5 @@ date,symbol,rsi_period,rsi_oversold,rsi_overbought,stop_loss_pct,take_profit_pct
 2026-12-04,ALL (suggested),21,25,75,0.004,0.008,-26.87,996
 2026-12-05,ALL (current),14,30,70,0.004,0.008,-101.23,1984
 2026-12-05,ALL (suggested),21,25,75,0.004,0.008,-29.19,977
+2026-12-08,ALL (current),14,30,70,0.004,0.008,-75.37,1796
+2026-12-08,ALL (suggested),21,30,70,0.003,0.006,-33.7,1760
