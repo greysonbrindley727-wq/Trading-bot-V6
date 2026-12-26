@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "lookback_days": 30,
   "stocks": [
     "AAPL",
@@ -19,19 +19,19 @@
     "rsi_overbought": 70,
     "stop_loss_pct": 0.004,
     "take_profit_pct": 0.008,
-    "return_pct": -47.24,
-    "num_trades": 1417
+    "return_pct": -37.85,
+    "num_trades": 1280
   },
   "best": {
-    "rsi_period": 14,
-    "rsi_oversold": 35,
-    "rsi_overbought": 65,
+    "rsi_period": 21,
+    "rsi_oversold": 25,
+    "rsi_overbought": 75,
     "stop_loss_pct": 0.006,
     "take_profit_pct": 0.012,
-    "return_pct": -30.2,
-    "num_trades": 890
+    "return_pct": -24.45,
+    "num_trades": 470
   },
   "would_change": true,
-  "note": "The best combination beat the current settings by 17.04 percentage points (need 1). Not applied: the tuner only suggests.",
+  "note": "The best combination beat the current settings by 13.40 percentage points (need 1). Not applied: the tuner only suggests.",
   "applied": false
 }
